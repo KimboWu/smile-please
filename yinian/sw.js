@@ -1,4 +1,4 @@
-const prefix='yinian-app-',key=prefix+'20261221-2';
+const prefix='yinian-app-',key=prefix+'20261221-3';
 const files=['./','index.html','style.css','ritual.css','readings.js','ritual.js','app.js','app.webmanifest','touch.png','icon192.png','icon512.png','landscape.png'];
 const urls=new Set(files.map(n=>new URL(n,self.registration.scope).href));
 self.addEventListener('install',e=>e.waitUntil((async()=>{

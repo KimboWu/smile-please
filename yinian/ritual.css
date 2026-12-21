@@ -8,7 +8,7 @@ body{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bot
 #motes{z-index:-1}
 #disk{animation:levitate 5s ease-in-out infinite;position:relative}
 #disk:before{content:"";position:absolute;inset:-5%;border-radius:100%;background:radial-gradient(closest-side,#eaca8d1f 58%,#edb95142 72%,transparent 97%);animation:light 3s ease-in-out infinite alternate;z-index:-1}
-#disk .heart{animation:spin 48s linear infinite}
+#disk .heart{transform-box:fill-box;transform-origin:50% 50%;animation:spin 48s linear infinite}
 #disk text{animation:lettergold 6s ease-in-out infinite}
 #disk .wheel g:nth-of-type(2n) text{animation-delay:-3s}
 #home h1 span{display:inline-block;animation:appear .82s cubic-bezier(.16,.72,.3,1) both,buoy 4.8s ease-in-out infinite;animation-delay:calc(var(--i)*.11s),calc(var(--i)*.38s + 1s)}
